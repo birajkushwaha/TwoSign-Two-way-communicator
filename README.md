@@ -31,11 +31,11 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/TwoSign-Two-way-communicator.git
+   git clone https://github.com/birajkushwaha/TwoSign-Two-way-communicator.git
    ```
 2. Install dependencies:
    ```bash
-   pip install -r requirements.txt
+   pip install opencv-python==4.8.1.78 mediapipe==0.10.21 tensorflow==2.19.1 numpy==1.26.4 customtkinter==5.2.2 pyttsx3==2.99 SpeechRecognition==3.14.3 PyAudio==0.2.14 protobuf==4.25.3
    ```
 
 3. Run the application:
@@ -55,4 +55,4 @@
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
-*Developed with ❤️ to empower communication.*
+*Developed by **Biraj Kushwaha** with ❤️ to empower communication.*
