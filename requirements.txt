@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+tensorflow
+numpy
+customtkinter
+pyttsx3
+SpeechRecognition
+pyaudio
+google-api-python-client
+protobuf==3.20.3
