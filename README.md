@@ -42,6 +42,10 @@
    ```bash
    python app/main.py
    ```
+4. ## 📱 Download App
+You can download and test the app here:
+https://github.com/birajkushwaha/TwoSign-Two-way-communicator/releases/download/V1.1/TwoSign.exe
+
 
 ## 📂 Project Structure
 
