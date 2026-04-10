@@ -54,9 +54,7 @@ https://github.com/birajkushwaha/TwoSign-Two-way-communicator/releases/download/
 - `landmark_data/`: Dataset and processing scripts.
 - `train_alphabet.py`: Training script for the alphabet recognition model.
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 *Developed by **Biraj Kushwaha** with ❤️ to empower communication.*
