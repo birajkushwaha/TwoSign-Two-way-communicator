@@ -57,4 +57,4 @@ https://github.com/birajkushwaha/TwoSign-Two-way-communicator/releases/download/
 
 
 ---
-*Developed by **Biraj Kushwaha** with ❤️ to empower communication.*
+*Developed by **Biraj Kushwaha** and **Aarush Chauhan** with ❤️ to empower communication.*
